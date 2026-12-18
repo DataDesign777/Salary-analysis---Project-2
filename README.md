@@ -1,5 +1,4 @@
-# Salary-analysis
-# Project 2 Analysis
+# Salary-analysis --- Project 2
 
 ## Introduction
 In this project I wanted to understand what skills top employers request and how to land more pay.
@@ -35,11 +34,11 @@ It includes detailed information on:
 - Skills
 
 ## 1.Do more skills get you better pay?
- Skill: Power Query (ETL)
+### Skill: Power Query (ETL)
 
 I first used Power Query to extract the original data (data_salary_all.xlsx) and create two queries:  
 - First one with all the data jobs information.  
-- The second listing the skills for each job ID.  
+- The second listing the skills for each job ID.
 After I cleaned the query and loaded it into tables. Below here you see the finalized query's before loading, ready to be analyzed.
 
 Salary_jobs_all  
@@ -60,7 +59,8 @@ Roles that require fewer skills, like Business Analyst, tend to offer lower sala
 
 #### PivotTable
 
-I made a PivotTable using the Data Model I created with Power Pivot and added a new measure to calculate the median salary for United States jobs.
+I made a PivotTable using the Data Model I created with Power Pivot and added a new measure to calculate the median salary for United States jobs.  
+
     ```
     =CALCULATE(
         MEDIAN(data_jobs_all[salary_year_avg]),
@@ -69,7 +69,7 @@ I made a PivotTable using the Data Model I created with Power Pivot and added a 
 
 #### DAX
 
-- To calculate the median year salary I used DAX.
+To calculate the median year salary I used DAX.
 
     ```
     Median Salary := MEDIAN(data_jobs_all[salary_year_avg])
@@ -77,7 +77,7 @@ I made a PivotTable using the Data Model I created with Power Pivot and added a 
 
 ### 📊 Analysis
 
-In this PivotTable below you'll see that most jobs are pretty aligned with their median salaries with some exceptions, like engineer jobs of Cloud, Machine learning and software. In these cases you're better of working in the USA. The median salary filter can make this first row different in however one might set it.  
+In this PivotTable below you'll see that most jobs are pretty aligned with their median salaries with some exceptions, like engineer jobs of Cloud, Machine learning and software. In these cases you're better of working in the USA. The median salary column can be filtered by country.   
 <img width="1147" height="400" alt="image" src="https://github.com/user-attachments/assets/38c08f09-185f-4dba-ba68-0786bcbc4451" />
 
 ## 3.What are the top skills of data professionals?
@@ -94,6 +94,7 @@ Created a relationship between my two tables using the `job_id` column.
 ### Analysis
 
 I've analyzed which one of these skills are most commonly used in data jobs. Which particular skills depends on what Science role you are looking for. The applied filter Shows SQL are  Python mostly used in general. Below i'll demonstrate this showing 3 different filters included in the science roles. Check my full project is you want to filter more roles in sciences.
+
 Data analyst  
 <img width="490" height="216" alt="Screenshot 2026-12-18 140529" src="https://github.com/user-attachments/assets/d7593a1a-0765-40f2-b85a-379623b0fe86" />  
 Data engineer  

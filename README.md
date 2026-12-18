@@ -1,4 +1,4 @@
-# Salary-analysis --- Project 2
+# Salary analysis
 
 ## Introduction
 In this project I wanted to understand what skills top employers request and how to land more pay.
